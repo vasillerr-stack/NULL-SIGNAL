@@ -14,6 +14,7 @@
 ## TRAILER
 
 ![NULL SIGNAL TRAILER](NULL_SIGNAL_GIF.gif)
+![NULL SIGNAL TRAILER](NULL_SIGNAL_GIF2.gif)
 
 ## Основные механики
 
