@@ -73,7 +73,7 @@
 
 После публикации релиза добавьте сюда ссылку на Windows x64:
 
-**[Скачать NULL SIGNAL — Windows x64](https://github.com/USERNAME/NULL-SIGNAL/releases/latest)**
+**[Скачать NULL SIGNAL — Windows x64]([https://github.com/USERNAME/NULL-SIGNAL/releases/latest](https://github.com/vasillerr-stack/NULL-SIGNAL/releases))**
 
 Замените `USERNAME` на имя своего GitHub-аккаунта, если название репозитория отличается — также обновите `NULL-SIGNAL`.
 
