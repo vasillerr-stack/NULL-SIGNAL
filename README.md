@@ -71,7 +71,7 @@
 
 ## Скачать игру
 
-**[Скачать NULL SIGNAL — Windows x64](https://github.com/vasillerr-stack/NULL-SIGNAL/releases/download/v1.0.0/NULL_SIGNAL_Windows_x64_v1.0.zip)**
+**[Скачать NULL SIGNAL - Windows x64](https://github.com/vasillerr-stack/NULL-SIGNAL/releases/download/v1.0.0/NULL_SIGNAL_Windows_x64_v1.0.zip)**
 
 ---
 
